@@ -1,0 +1,24 @@
+print(" apka Swagat a KBC main\n pehla sawal apko computer screen pr")
+
+Questions=[["who  is PM of INDIA?","A. Varun\nB. Amit Shah\nC. Modi\nD. Ram dulare" ,"C"],
+           ["what the name of national bird","A. Hen\nB. crow\nC. loin\nD. Peacock","D"],
+           ["who is the CM of UP", "A. Yogi ji\nB. Vijay\nC. Modi\nD. Ram dulare"]]
+money = 0
+for i in Questions:
+    print(i[0])
+    print(i[1])
+    ans=input("write your answer :") 
+    if ans.upper()== i[2]: #upper use es liye kiya h jis se small capital ka frk na pde
+        print("SAHI JAWAB")
+        money+=1000
+    else:   
+        print("GALAT JAWAB")
+        money=0
+        break
+    choice= input("continue or exit :")
+    if choice.lower()=="continue":
+        continue
+        
+    else:
+        break
+print("AAP GHR LE JA RHE HAI..", money)
